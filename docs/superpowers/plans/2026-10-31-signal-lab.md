@@ -18,7 +18,7 @@
 - `app_pages/kline_charts.py`（本仓库惯用别名 `kc`）：`extract_symbol_data(df, sym_key, exchange)` → `(bars, meta)`；bars 列：`_x`(datetime)、`open/high/low/close`、`volume`；`to_echarts_ohlc/volume/ma/macd`、`build_symbol_candle_option(..., mark_date=)`、`build_chart_meta(labels, ohlc, ma_lines, signals)`、`build_echarts_html(chart_configs, metas)`。
 - CCv2（`st.components.v2.component`）：模块级注册一次；JS 必须 `export default function(component)`，用 `setStateValue`/`setTriggerValue` 回传；**禁止 v1 API**（`components.v1.html`、`Streamlit.setComponentValue` 等）。state 键回调名 `on_<key>_change`。
 - 页面在 `streamlit_app.py` 用 `st.Page` 注册到 `pages` 字典的分区列表。
-- 运行测试：`cd /home/lei/repo/signalview && uv run pytest tests/<file> -v`
+- 运行测试：`cd /home/lei/repohome/signalview && uv run pytest tests/<file> -v`
 
 ---
 
@@ -164,7 +164,7 @@ if __name__ == "__main__":
 把返回数组写到 `/tmp/signal_lab_raw.json`（由工具侧保存），然后：
 
 Run: `uv run python scripts/fetch_signal_lab.py /tmp/signal_lab_raw.json`
-Expected: `写入 /home/lei/repo/signalview/data/signal_lab_cases.json: 300+ 条（丢弃 N 条…）`
+Expected: `写入 /home/lei/repohome/signalview/data/signal_lab_cases.json: 300+ 条（丢弃 N 条…）`
 
 - [ ] **Step 4: 校验数据质量**
 

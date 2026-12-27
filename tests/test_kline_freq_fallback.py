@@ -29,7 +29,7 @@ def _run_page_with_mock_fetch(allow_aggregates, allow_bases):
     bases_repr = repr(list(allow_bases))
     script = f'''
 import sys
-sys.path.insert(0, "/home/lei/repo/signalview")
+sys.path.insert(0, "/home/lei/repohome/signalview")
 import pandas as pd
 import streamlit
 class _FakeQP:
@@ -90,7 +90,7 @@ page_kline_fullscreen()
         _kfs._build_symbol_name_map,
         _kfs._build_preset_name_map,
     )
-    with tempfile.NamedTemporaryFile(mode="w", suffix=".py", delete=False, dir="/home/lei/repo/signalview") as f:
+    with tempfile.NamedTemporaryFile(mode="w", suffix=".py", delete=False, dir="/home/lei/repohome/signalview") as f:
         f.write(script)
         path = f.name
     try:

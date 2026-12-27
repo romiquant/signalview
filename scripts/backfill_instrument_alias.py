@@ -22,7 +22,7 @@ import re
 import sys
 from typing import Any
 
-sys.path.insert(0, "/home/lei/repo/signalview")
+sys.path.insert(0, "/home/lei/repohome/signalview")
 
 import psycopg.types.json
 import pypinyin
